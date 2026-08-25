@@ -1,0 +1,26 @@
+// 主题变量
+:root {
+  --primary-color: #1677ff;
+  --success-color: #00b578;
+  --warning-color: #ff8f1f;
+  --danger-color: #ff4d4f;
+  --text-color: #333333;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border-color: #eeeeee;
+  --bg-color: #f5f5f5;
+  --bg-white: #ffffff;
+  --tabbar-height: 50px;
+  --safe-area-bottom: env(safe-area-inset-bottom);
+}
+
+// SCSS 变量
+$primary-color: #1677ff;
+$success-color: #00b578;
+$warning-color: #ff8f1f;
+$danger-color: #ff4d4f;
+$text-color: #333333;
+$text-secondary: #666666;
+$border-color: #eeeeee;
+$bg-color: #f5f5f5;
+$tabbar-height: 50px;

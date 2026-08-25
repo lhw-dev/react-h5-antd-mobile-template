@@ -1,0 +1,89 @@
+.profile-page {
+  padding-bottom: 80px;
+
+  .profile-header {
+    background: linear-gradient(135deg, #1677ff 0%, #0958d9 100%);
+    padding: 40px 24px 24px;
+
+    .user-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .avatar-fallback {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 24px;
+        font-weight: 600;
+      }
+
+      .user-detail {
+        .nickname {
+          font-size: 20px;
+          font-weight: 600;
+          color: #fff;
+          margin-bottom: 4px;
+        }
+
+        .user-id {
+          font-size: 12px;
+          color: rgba(255, 255, 255, 0.7);
+        }
+      }
+    }
+  }
+
+  .profile-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+    background: #fff;
+    margin-bottom: 8px;
+
+    .stat-item {
+      text-align: center;
+
+      .stat-value {
+        font-size: 20px;
+        font-weight: 600;
+        color: #333;
+      }
+
+      .stat-label {
+        font-size: 12px;
+        color: #999;
+        margin-top: 4px;
+      }
+    }
+  }
+
+  .profile-menu {
+    margin-bottom: 16px;
+
+    .adm-list-item {
+      padding-left: 16px;
+    }
+  }
+
+  .logout-section {
+    padding: 0 16px;
+    margin-bottom: 24px;
+  }
+
+  .version-info {
+    text-align: center;
+    padding: 16px;
+
+    p {
+      font-size: 12px;
+      color: #ccc;
+      line-height: 1.8;
+    }
+  }
+}

@@ -1,0 +1,126 @@
+.home-page {
+  padding-bottom: 60px;
+
+  .home-search {
+    padding: 12px 16px;
+    background: #fff;
+
+    .search-input {
+      height: 36px;
+      line-height: 36px;
+      background: #f5f5f5;
+      border-radius: 18px;
+      padding: 0 16px;
+      font-size: 14px;
+      color: #999;
+      text-align: center;
+    }
+  }
+
+  .home-banner {
+    height: 160px;
+
+    .banner-item {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+
+      h3 {
+        font-size: 24px;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .home-grid {
+    padding: 16px;
+    background: #fff;
+    margin-top: 8px;
+
+    .grid-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 8px 0;
+
+      .grid-icon {
+        font-size: 28px;
+        margin-bottom: 4px;
+      }
+
+      .grid-title {
+        font-size: 12px;
+        color: #666;
+      }
+    }
+  }
+
+  .home-section {
+    padding: 16px;
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .recommend-card {
+      .card-content {
+        display: flex;
+        gap: 12px;
+      }
+
+      .card-image {
+        width: 100px;
+        height: 100px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+
+      .card-info {
+        flex: 1;
+
+        h4 {
+          font-size: 14px;
+          font-weight: 500;
+          margin-bottom: 8px;
+          line-height: 1.4;
+        }
+
+        .card-tags {
+          display: flex;
+          gap: 8px;
+          margin-bottom: 8px;
+        }
+
+        .card-price {
+          .price {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ff4d4f;
+          }
+
+          .original {
+            font-size: 12px;
+            color: #999;
+            text-decoration: line-through;
+            margin-left: 8px;
+          }
+        }
+      }
+    }
+  }
+}
