@@ -1,7 +1,7 @@
 {
-  "name": "react-h5-antd-mobile-v5",
+  "name": "react-h5-template",
   "version": "1.0.0",
-  "description": "React18 + TypeScript + Vite + antd-mobile v5 + Zustand 移动端H5开源架构",
+  "description": "React18 + TypeScript + Vite + antd-mobile v5 + Zustand 移动端H5模版",
   "type": "module",
   "scripts": {
     "dev": "vite --host",

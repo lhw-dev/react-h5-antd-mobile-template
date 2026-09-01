@@ -8,7 +8,7 @@ import {
   CouponOutline,
 } from 'antd-mobile-icons'
 import { Layout } from '@/components'
-import { useUserStore, useGlobalStore } from '@/stores'
+import { useUserStore } from '@/stores'
 import './index.scss'
 
 const menuItems = [
@@ -22,7 +22,6 @@ const menuItems = [
 const Profile: React.FC = () => {
   const navigate = useNavigate()
   const { userInfo, logout } = useUserStore()
-  const { setShowTabBar } = useGlobalStore()
 
   const handleLogout = () => {
     logout()

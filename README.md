@@ -1,6 +1,12 @@
-# React H5 移动端架构
+# React H5 Template
 
-> React 18 + TypeScript + Vite + antd-mobile v5 + Zustand 移动端 H5 开源架构
+> React 18 + TypeScript + Vite + antd-mobile v5 + Zustand 移动端H5模版
+
+## 在线预览
+
+📱 **扫码体验** 或点击 [在线预览](https://react-h5-template.pages.dev/)
+
+![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://react-h5-template.pages.dev/)
 
 ## 技术栈
 

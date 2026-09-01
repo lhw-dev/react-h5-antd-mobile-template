@@ -2,7 +2,6 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import { TabBar } from 'antd-mobile'
 import { HeartOutline, UserCircleOutline } from 'antd-mobile-icons'
 import { useGlobalStore } from '@/stores'
-import type { RouteMeta } from '@/types'
 
 const tabItems = [
   { key: '/home', title: '首页', icon: <HeartOutline /> },

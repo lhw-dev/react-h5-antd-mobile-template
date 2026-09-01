@@ -1,6 +1,5 @@
 import { Navigate, useLocation } from 'react-router-dom'
 import { useUserStore } from '@/stores'
-import { NavBar } from 'antd-mobile'
 import { useEffect } from 'react'
 
 interface AuthGuardProps {

@@ -3,7 +3,7 @@ import { useNavigate, useLocation } from 'react-router-dom'
 import { Form, Input, Button, Toast } from 'antd-mobile'
 import { EyeInvisibleOutline, EyeOutline } from 'antd-mobile-icons'
 import { useUserStore } from '@/stores'
-import { userApi } from '@/services/api'
+// import { userApi } from '@/services/api'
 import './index.scss'
 
 const Login: React.FC = () => {
