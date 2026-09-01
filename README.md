@@ -4,9 +4,9 @@
 
 ## 在线预览
 
-📱 **扫码体验** 或点击 [在线预览](https://react-h5-template.pages.dev/)
+📱 **扫码体验** 或点击 [在线预览](https://react-h5-template-eee.pages.dev/)
 
-![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://react-h5-template.pages.dev/)
+![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://react-h5-template-eee.pages.dev/)
 
 ## 技术栈
 
